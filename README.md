@@ -3,7 +3,7 @@
 - Name: KURT PALAVINO
 - Section: IV-BSIT B
 - Course: ELEC 3 – Node.js
--*Instructor: Carl Gustaf Patrik B. Ferrer
+- Instructor: Carl Gustaf Patrik B. Ferrer
 
 ## Activities
 
@@ -15,7 +15,6 @@
 | N2 | Modular Calculator | Calculator split into operations.js and formatter.js, reads input from process.argv | [set1/n2-calculator](set1/n2-calculator) |
 | N3 | File Manager with fs and path | Create, read, update, delete, and list text files inside the files folder | [set1/n3-file-manager](set1/n3-file-manager) |
 
-
 ## How to Run
 
 
@@ -24,7 +23,7 @@
 ### N1 – Project Setup and Package Management
 
 ```bash
-cd set1/n1-setup
+cd ELEC3-Nodejs-Palavino/set1/n1-setup
 npm install
 npm start
 ```
@@ -32,7 +31,7 @@ npm start
 ### N2 – Modular Calculator
 
 ```bash
-cd set1/n2-calculator
+cd ELEC3-Nodejs-Palavino/set1/n2-calculator
 node index.js add 12 8
 node index.js average 85 90 78
 node index.js divide 10 0
@@ -42,7 +41,7 @@ node index.js divide 10 0
 ### N3 – File Manager with fs and path
 
 ```bash
-cd set1/n3-file-manager
+cd ELEC3-Nodejs-Palavino/set1/n3-file-manager
 node index.js create sample.txt "Hello"
 node index.js read sample.txt
 node index.js update sample.txt "More text"
