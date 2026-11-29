@@ -32,7 +32,7 @@ Requires Node.js. Open a terminal in the repository folder, then run the command
 ### N1 – Project Setup and Package Management
 
 ```bash
-cd set1/n1-setup
+cd ELEC3-Nodejs-Palavino/set1/n1-setup
 npm install
 npm start
 ```
@@ -42,7 +42,7 @@ npm start
 ### N2 – Modular Calculator
 
 ```bash
-cd set1/n2-calculator
+cd ELEC3-Nodejs-Palavino/set1/n2-calculator
 node index.js add 12 8
 node index.js average 85 90 78
 node index.js divide 10 0
@@ -52,41 +52,12 @@ node index.js divide 10 0
 ### N3 – File Manager with fs and path
 
 ```bash
-cd set1/n3-file-manager
+cd ELEC3-Nodejs-Palavino/set1/n3-file-manager
 node index.js create sample.txt "Hello"
 node index.js read sample.txt
 node index.js update sample.txt "More text"
 node index.js delete sample.txt
 node index.js list
-```
-
-
-## Set 2
-
-### N4 – Basic HTTP Server
-
-```bash
-cd set2/n4-server
-node server.js
-# open http://localhost:8000
-```
-
-
-### N5 – REST-style API
-
-```bash
-cd set2/n5-api
-node server.js
-# test http://localhost:8000/api/students
-```
-
-
-### N6 – Middleware and API Testing
-
-```bash
-cd set2/n6-middleware
-node server.js
-# test with Thunder Client or Postman
 ```
 
 
