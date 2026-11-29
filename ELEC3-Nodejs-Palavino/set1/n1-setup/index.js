@@ -1,7 +1,7 @@
 // Name: KURT PALAVINO
 // Section: IV-BSIT B
 // Activity: N1 - Project Setup and Package Management
-// Date: November 23, 2026
+
 
 const dayjs = require('dayjs');
 
