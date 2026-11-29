@@ -28,8 +28,6 @@ npm install
 npm start
 ```
 
-
-
 ### N2 – Modular Calculator
 
 ```bash
