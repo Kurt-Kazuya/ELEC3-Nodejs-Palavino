@@ -21,7 +21,7 @@ const server = http.createServer((req, res) => {
     res.end(`
       <h1>About Me</h1>
       <p>I am 4th year BSIT student and learning Node.js in ELECTIVE 3.</p>
-      <p>I enjoy building programs and learning how web development works.</p>
+      <p>I enjoy creating programs and learning how web development works.</p>
       <a href="/">Home</a>
     `);
   } else if (req.url === '/contact') {

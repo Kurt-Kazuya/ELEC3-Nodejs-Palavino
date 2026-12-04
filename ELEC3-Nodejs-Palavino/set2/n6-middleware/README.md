@@ -1,9 +1,8 @@
 # N6 - Middleware and API Testing
 
-This is a copy of the N5 Students API with two custom middleware functions added.
 
 | Middleware | What it does |
-|------------|--------------|
+
 | `logger` | Logs the date/time, HTTP method, and URL of every request in the terminal |
 | `jsonMiddleware` | Sets `Content-Type: application/json` for every response, so the routes do not repeat it |
 
