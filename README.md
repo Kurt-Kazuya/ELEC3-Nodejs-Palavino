@@ -59,10 +59,6 @@ node index.js list
 ```
 
 
-```
-
-
-
 
 ## Set 2
 
