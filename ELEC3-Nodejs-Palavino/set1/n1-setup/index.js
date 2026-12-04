@@ -1,0 +1,13 @@
+// Name: KURT PALAVINO
+// Section: IV-BSIT B
+// Activity: N1 - Project Setup and Package Management
+
+
+const dayjs = require('dayjs');
+
+const name = 'KURT PALAVINO';
+const today = dayjs().format('MMMM D, YYYY h:mm A');
+
+console.log(`Hello! My name is ${name}.`);
+console.log('This is my first Node.js project for ELEC 3.');
+console.log(`Today is ${today}.`);
